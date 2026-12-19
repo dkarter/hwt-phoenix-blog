@@ -11,8 +11,8 @@ mise install \
   dprint \
   elixir \
   erlang \
+  betterleaks \
   fnox \
-  gitleaks \
+  hk \
   jq \
-  lefthook \
   pitchfork

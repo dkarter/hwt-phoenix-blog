@@ -138,6 +138,6 @@ committed. HWT maps lnr's JSON fields directly into private per-worktree ticket 
 mise run check
 ```
 
-Lefthook enforces conventional commit messages and scans staged changes with gitleaks. Pre-push runs
+hk enforces conventional commit messages and scans staged changes with betterleaks. Pre-push runs
 the full project check. `fnox` is available for future secret-backed integrations; this local demo
 uses only non-secret PostgreSQL development credentials.

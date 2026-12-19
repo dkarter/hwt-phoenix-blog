@@ -8,8 +8,6 @@ dprint = "latest"
 elixir = "1.20.4-otp-29"
 erlang = "29.0.6"
 fnox = "latest"
-gitleaks = "latest"
-lefthook = "latest"
 pitchfork = "2.27.0"
 "github:dkarter/lnr" = "latest"
 jq = "latest"
@@ -17,9 +15,11 @@ jq = "latest"
   "linux",
   "macos",
 ], postinstall = 'make -C "$MISE_TOOL_INSTALL_PATH" && mkdir -p "$MISE_TOOL_INSTALL_PATH/bin" && install -m 0755 "$MISE_TOOL_INSTALL_PATH/src/dnsmasq" "$MISE_TOOL_INSTALL_PATH/bin/dnsmasq"', url = "https://thekelleys.org.uk/dnsmasq/dnsmasq-{{ version }}.tar.xz", checksum = "sha256:0c00d4e5c97c8306e5fb932b348b34269c9c29a0e7df0e8e82958b407092bc19", strip_components = "1", bin_path = "bin" }
+hk = "2.17.0"
+betterleaks = "2.0.3"
 
 [hooks]
-postinstall = "lefthook install"
+postinstall = "hk install --mise"
 
 [tasks.fmt]
 description = "Formats all supported files"
